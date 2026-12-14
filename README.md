@@ -1,4 +1,13 @@
-# Bảng tính ngày / Personal date calculation kit
+# Personal Date Calculation Kit — حساب التواريخ والأعمار والمدد
+
+**Free to use — start with [`date-calculator.html`](date-calculator.html) in this repository.**
+Tool page: https://matya1406-coder.github.io/free-tools/b-ng-t-nh-ng-y-personal-date-calculation-7/ · Arabic: https://matya1406-coder.github.io/free-tools/ar/b-ng-t-nh-ng-y-personal-date-calculation-7/
+More free files: https://matya1406-coder.github.io/free-tools/smart-office/ · New free files first on Telegram: https://t.me/maktabak_alzaki
+
+> ملف مجاني جاهز للاستخدام داخل هذا المشروع، وملفات مجانية أكثر في
+> مكتبة مكتبك الذكي وقناة التيليجرام أعلاه.
+
+---
 
 Đây là mẫu công thức có thể dùng ngay trong Excel, kèm mã tính mốc cho n8n. Đây là tài liệu văn bản, không phải tệp XLSX đính kèm. / This is a usable Excel template plus n8n milestone code, supplied as text rather than an attached XLSX workbook.
 

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Personal date calculator — free</title>
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:2rem auto;padding:0 16px;line-height:1.6}label{display:block;margin:14px 0 4px;font-weight:650}input{padding:10px;font-size:1rem}button{padding:12px 22px;font-size:1rem;margin-top:18px;cursor:pointer}#out{background:#f3f8f5;border:1px solid #cbd8d2;border-radius:10px;padding:16px;margin-top:18px;white-space:pre-line}</style>
+</head><body>
+<h1>Personal date calculator</h1>
+<p>Days between two dates, exact age, and adding days — free, runs in your browser, nothing is uploaded.</p>
+<label>Start / birth date <input type="date" id="a"></label>
+<label>End date <input type="date" id="b"></label>
+<label>Add days to start date <input type="number" id="n" value="30"></label>
+<button onclick="run()">Calculate</button>
+<div id="out"></div>
+<p>More free files: <a href="https://matya1406-coder.github.io/free-tools/smart-office/">مكتبة مكتبك الذكي</a> ·
+<a href="https://t.me/maktabak_alzaki">Telegram channel</a></p>
+<script>
+function daysBetween(a,b){return Math.round((Date.UTC(b.getFullYear(),b.getMonth(),b.getDate())-Date.UTC(a.getFullYear(),a.getMonth(),a.getDate()))/86400000);}
+function ageParts(birth,on){let y=on.getFullYear()-birth.getFullYear(),m=on.getMonth()-birth.getMonth(),d=on.getDate()-birth.getDate();
+ if(d<0){m--;d+=new Date(on.getFullYear(),on.getMonth(),0).getDate();}
+ if(m<0){y--;m+=12;}return{y:y,m:m,d:d};}
+function addDays(a,n){const r=new Date(a);r.setDate(r.getDate()+n);return r;}
+function run(){const a=new Date(document.getElementById('a').value),b=new Date(document.getElementById('b').value),
+ n=parseInt(document.getElementById('n').value||'0',10),o=document.getElementById('out');
+ if(isNaN(a)){o.textContent='Pick a start date first.';return;}
+ let s='Start + '+n+' days = '+addDays(a,n).toISOString().slice(0,10);
+ if(!isNaN(b)){const p=ageParts(a,b);
+  s+='\nDays between: '+daysBetween(a,b)+'\nAge / duration: '+p.y+' years, '+p.m+' months, '+p.d+' days';}
+ o.textContent=s;}
+</script></body></html>
