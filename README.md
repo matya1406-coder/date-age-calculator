@@ -3,6 +3,7 @@
 **Free to use — start with [`date-calculator.html`](date-calculator.html) in this repository.**
 Tool page: https://matya1406-coder.github.io/free-tools/b-ng-t-nh-ng-y-personal-date-calculation-7/ · Arabic: https://matya1406-coder.github.io/free-tools/ar/b-ng-t-nh-ng-y-personal-date-calculation-7/
 More free files: https://matya1406-coder.github.io/free-tools/smart-office/ · New free files first on Telegram: https://t.me/maktabak_alzaki
+Repository: https://github.com/matya1406-coder/date-age-calculator
 
 > ملف مجاني جاهز للاستخدام داخل هذا المشروع، وملفات مجانية أكثر في
 > مكتبة مكتبك الذكي وقناة التيليجرام أعلاه.
